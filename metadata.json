@@ -1,0 +1,6 @@
+{
+  "name": "KrishiMitra AI",
+  "description": "Smart Farming, Better Harvests — AI-powered Indian agriculture companion for plant disease screening, local weather analytics, crop recommendations, mandi prices, and multilingual guidance.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
